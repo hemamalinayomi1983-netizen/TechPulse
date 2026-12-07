@@ -1,6 +1,62 @@
 {
   "articles": [
     {
+      "id": "rss-4f9422a07ae9bc44",
+      "title": "A Greener Anatahan",
+      "category": "Technology News",
+      "excerpt": "More than 20 years after its first recorded eruption, the Northern Mariana Islands’ Anatahan volcano is green again.",
+      "body": "More than 20 years after its first recorded eruption, the Northern Mariana Islands’ Anatahan volcano is green again.",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/a-greener-anatahan/ISS074-E-4940_th.jpg?w=720&h=480&fit=clip",
+      "date": "Mon, 07 Dec 2026 05:00:00 +0000",
+      "source": "NASA News",
+      "origin": "rss",
+      "sponsored": false,
+      "url": "https://science.nasa.gov/earth/earth-observatory/a-greener-anatahan/",
+      "link": "https://science.nasa.gov/earth/earth-observatory/a-greener-anatahan/"
+    },
+    {
+      "id": "rss-61268f68d6631dfd",
+      "title": "APOD: 2026 December 7 – Deep Andromeda",
+      "category": "Technology News",
+      "excerpt": "APOD Science APOD APOD: 2026 December 7… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Deep Andromeda Explanation: What […]",
+      "body": "APOD Science APOD APOD: 2026 December 7… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Deep Andromeda Explanation: What […]",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/M31Deep_Kayali_1824.jpg?w=1024&h=689&fit=clip",
+      "date": "Mon, 07 Dec 2026 05:05:00 +0000",
+      "source": "NASA News",
+      "origin": "rss",
+      "sponsored": false,
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda/",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda/"
+    },
+    {
+      "id": "rss-62888268fe0e0c34",
+      "title": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
+      "category": "Technology News",
+      "excerpt": "The New York Times is reporting that the Trump administration used $300 million from the TikTok settlement to fund its dramatic remaking of DC, including the stalled arch project and the White House ballroom. The Times notes that these sorts of settlements are normally either deposited into the US Treasury or paid directly to groups […]",
+      "body": "The New York Times is reporting that the Trump administration used $300 million from the TikTok settlement to fund its dramatic remaking of DC, including the stalled arch project and the White House ballroom. The Times notes that these sorts of settlements are normally either deposited into the US Treasury or paid directly to groups […]",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/gettyimages-2242326163.jpg?quality=90&strip=all&crop=0%2C10.737892056687%2C100%2C78.524215886627&w=1200",
+      "date": "2026-12-06T20:05:21-05:00",
+      "source": "The Verge",
+      "origin": "rss",
+      "sponsored": false,
+      "url": "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover",
+      "link": "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover"
+    },
+    {
+      "id": "rss-a677ba5900d56ab6",
+      "title": "India wants to be a chip powerhouse. What's standing in its way?",
+      "category": "Technology News",
+      "excerpt": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts.",
+      "body": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d4f3/live/9cb14f40-ef3f-11f1-8877-c55f6d31b950.jpg",
+      "date": "Mon, 07 Dec 2026 00:28:13 GMT",
+      "source": "BBC Technology",
+      "origin": "rss",
+      "sponsored": false,
+      "url": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss"
+    },
+    {
       "id": "rss-070c60c7599b03f5",
       "title": "There are too many yearly app recaps",
       "category": "Technology News",
@@ -1623,62 +1679,6 @@
       "sponsored": false,
       "url": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss",
       "link": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "rss-ad347817a1433584",
-      "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
-      "category": "Technology News",
-      "excerpt": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
-      "body": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7abe/live/8f4db840-eda8-11f1-99b6-a35a62fa4264.png",
-      "date": "Tue, 01 Dec 2026 21:10:26 GMT",
-      "source": "BBC Technology",
-      "origin": "rss",
-      "sponsored": false,
-      "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
-      "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "rss-d14b20c7af53ad46",
-      "title": "Could hackers take control of your car?",
-      "category": "Technology News",
-      "excerpt": "Automotive security experts warn that cars are increasingly likely to be attacked by hackers.",
-      "body": "Automotive security experts warn that cars are increasingly likely to be attacked by hackers.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2953/live/f714a640-e3fe-11f1-99a1-253766e7ad8b.jpg",
-      "date": "Wed, 02 Dec 2026 00:49:42 GMT",
-      "source": "BBC Technology",
-      "origin": "rss",
-      "sponsored": false,
-      "url": "https://www.bbc.co.uk/news/articles/cm98x37pn9z2o?at_medium=RSS&at_campaign=rss",
-      "link": "https://www.bbc.co.uk/news/articles/cm98x37pn9z2o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "rss-b7511ee8d3fbc98d",
-      "title": "Hubble Studies Galaxy Similar to Milky Way",
-      "category": "Technology News",
-      "excerpt": "A brilliant galaxy with a distinct galactic bar called NGC 4394 takes center stage in this NASA/ESA Hubble Space Telescope image released Nov. 24, 2026. With its graceful spiral arms and central bar of stars, NGC 4394 closely resembles what astronomers think our home galaxy, the Milky Way, would look like if we were able […]",
-      "body": "A brilliant galaxy with a distinct galactic bar called NGC 4394 takes center stage in this NASA/ESA Hubble Space Telescope image released Nov. 24, 2026. With its graceful spiral arms and central bar of stars, NGC 4394 closely resembles what astronomers think our home galaxy, the Milky Way, would look like if we were able […]",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/11/55671962568-3431d239e2-o.jpg",
-      "date": "Mon, 30 Nov 2026 16:16:57 +0000",
-      "source": "NASA News",
-      "origin": "rss",
-      "sponsored": false,
-      "url": "https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way/",
-      "link": "https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way/"
-    },
-    {
-      "id": "rss-3578a798db8b95c8",
-      "title": "The College Board says SAT test taker data was breached with help from AI",
-      "category": "Technology News",
-      "excerpt": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR. In a blog post, the College Board says the attacker may have used \"sophisticated AI tools\" to access systems used to […]",
-      "body": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR. In a blog post, the College Board says the attacker may have used \"sophisticated AI tools\" to access systems used to […]",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/STK483_EDUCATION_D.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
-      "date": "2026-11-30T15:32:52-05:00",
-      "source": "The Verge",
-      "origin": "rss",
-      "sponsored": false,
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach"
     }
   ]
 }
