@@ -1,6 +1,20 @@
 {
   "articles": [
     {
+      "id": "rss-995c0b925577e572",
+      "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+      "category": "Technology News",
+      "excerpt": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
+      "body": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2f1a/live/0af01aa0-f7cd-11f1-9602-df1e2a6c7f07.jpg",
+      "date": "Thu, 17 Dec 2026 02:23:09 GMT",
+      "source": "BBC Technology",
+      "origin": "rss",
+      "sponsored": false,
+      "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
       "id": "rss-b90502634573b200",
       "title": "Our favorite Installer things of 2026",
       "category": "Technology News",
@@ -1665,20 +1679,6 @@
       "sponsored": false,
       "url": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
       "link": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "rss-3911d3ab548b4af6",
-      "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
-      "category": "Technology News",
-      "excerpt": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way.",
-      "body": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/04be/live/8c351a30-f8b7-11f1-a11e-7d1d67700488.jpg",
-      "date": "Tue, 15 Dec 2026 18:02:43 GMT",
-      "source": "BBC Technology",
-      "origin": "rss",
-      "sponsored": false,
-      "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
-      "link": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss"
     }
   ]
 }
