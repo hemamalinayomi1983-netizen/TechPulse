@@ -1,6 +1,20 @@
 {
   "articles": [
     {
+      "id": "rss-721dbb573d694585",
+      "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
+      "category": "Technology News",
+      "excerpt": "APOD Science APOD APOD: 2026 December 19 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. originalannotated Pinhole Panorama […]",
+      "body": "APOD Science APOD APOD: 2026 December 19 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. originalannotated Pinhole Panorama […]",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/FisheyeSolargraphyPanorama360Milovanova.jpg?w=1024&h=1024&fit=clip",
+      "date": "Sat, 19 Dec 2026 05:05:00 +0000",
+      "source": "NASA News",
+      "origin": "rss",
+      "sponsored": false,
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/"
+    },
+    {
       "id": "rss-f244e535399f8e03",
       "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
       "category": "Technology News",
@@ -1665,20 +1679,6 @@
       "sponsored": false,
       "url": "https://www.theverge.com/gadgets/1055700/beats-360-apple-watch-se-amazon-deal-sale",
       "link": "https://www.theverge.com/gadgets/1055700/beats-360-apple-watch-se-amazon-deal-sale"
-    },
-    {
-      "id": "rss-b51abb30b89b27d7",
-      "title": "Apple’s iOS 27.3 update expands Siri AI",
-      "category": "Technology News",
-      "excerpt": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September, with Bloomberg reporting that even bigger multitasking-focused updates are expected for iOS […]",
-      "body": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September, with Bloomberg reporting that even bigger multitasking-focused updates are expected for iOS […]",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&strip=all&crop=0%2C10.727837220746%2C100%2C78.544325558509&w=1200",
-      "date": "2026-12-14T13:32:19-05:00",
-      "source": "The Verge",
-      "origin": "rss",
-      "sponsored": false,
-      "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
-      "link": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability"
     }
   ]
 }
