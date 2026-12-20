@@ -1,6 +1,48 @@
 {
   "articles": [
     {
+      "id": "rss-991f0da8d55afe81",
+      "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
+      "category": "Technology News",
+      "excerpt": "APOD Science APOD APOD: 2026 December 20 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Solstice: A Year […]",
+      "body": "APOD Science APOD APOD: 2026 December 20 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Solstice: A Year […]",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SunsetsCal_Wilhelm_2211.jpg?w=566&h=1024&fit=clip",
+      "date": "Sun, 20 Dec 2026 05:05:00 +0000",
+      "source": "NASA News",
+      "origin": "rss",
+      "sponsored": false,
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/"
+    },
+    {
+      "id": "rss-8eb530568dbecf8e",
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "category": "Technology News",
+      "excerpt": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually […]",
+      "body": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually […]",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309357767.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "date": "2026-12-20T06:59:15-05:00",
+      "source": "The Verge",
+      "origin": "rss",
+      "sponsored": false,
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
+    },
+    {
+      "id": "rss-3a10e1099c1ee754",
+      "title": "Tech Life",
+      "category": "Technology News",
+      "excerpt": "A music streaming platform is banning fully AI-generated content.",
+      "body": "A music streaming platform is banning fully AI-generated content.",
+      "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0ptfyc9.jpg",
+      "date": "Tue, 15 Dec 2026 21:00:00 GMT",
+      "source": "BBC Technology",
+      "origin": "rss",
+      "sponsored": false,
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct8jz0?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/sounds/play/w3ct8jz0?at_medium=RSS&at_campaign=rss"
+    },
+    {
       "id": "rss-4e3d67c685016ee3",
       "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
       "category": "Technology News",
@@ -1637,48 +1679,6 @@
       "sponsored": false,
       "url": "https://www.theverge.com/gadgets/1056431/skylight-digital-calendar-15-inch-max-holiday-2026-sale-deal",
       "link": "https://www.theverge.com/gadgets/1056431/skylight-digital-calendar-15-inch-max-holiday-2026-sale-deal"
-    },
-    {
-      "id": "rss-ab546075fe29a37c",
-      "title": "The New York Times reaches AI licensing deal with Google",
-      "category": "Technology News",
-      "excerpt": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI products, according to TheWrap. This marks the second AI licensing agreement […]",
-      "body": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI products, according to TheWrap. This marks the second AI licensing agreement […]",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2257008161.jpg?quality=90&strip=all&crop=0%2C10.735416741667%2C100%2C78.529166516666&w=1200",
-      "date": "2026-12-15T16:09:49-05:00",
-      "source": "The Verge",
-      "origin": "rss",
-      "sponsored": false,
-      "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
-      "link": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal"
-    },
-    {
-      "id": "rss-cb54ba7291cbad39",
-      "title": "Gemini’s computer use is now free on Mac",
-      "category": "Technology News",
-      "excerpt": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like \"pulling specs from a PDF to fill out web […]",
-      "body": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like \"pulling specs from a PDF to fill out web […]",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/Gemini-for-MacOS.webp?quality=90&strip=all&crop=0,3.4199101935869,100,93.160179612826",
-      "date": "2026-12-15T16:45:14-05:00",
-      "source": "The Verge",
-      "origin": "rss",
-      "sponsored": false,
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free"
-    },
-    {
-      "id": "rss-a6ff971a36aeffdb",
-      "title": "Sky blue is the future of LG’s RGB LED TVs",
-      "category": "Technology News",
-      "excerpt": "LG will show the next evolution of its RGB LED TVs at CES 2027, and it's sky blue. The 116-inch Quad Color Micro RGB AI MRGB99 TV (that's a mouthful) will include a cyan light source as part of its backlight, expanding on the red, green, and blue LEDs used on last year's model. Paired […]",
-      "body": "LG will show the next evolution of its RGB LED TVs at CES 2027, and it's sky blue. The 116-inch Quad Color Micro RGB AI MRGB99 TV (that's a mouthful) will include a cyan light source as part of its backlight, expanding on the red, green, and blue LEDs used on last year's model. Paired […]",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/LG-Quad-Color-Micro-RGB-AI_main.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-      "date": "2026-12-15T20:00:00-05:00",
-      "source": "The Verge",
-      "origin": "rss",
-      "sponsored": false,
-      "url": "https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027",
-      "link": "https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027"
     }
   ]
 }
