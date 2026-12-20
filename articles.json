@@ -1,6 +1,34 @@
 {
   "articles": [
     {
+      "id": "rss-4e3d67c685016ee3",
+      "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+      "category": "Technology News",
+      "excerpt": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
+      "body": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5530/live/e48956f0-fa11-11f1-9bd3-41cc38a77406.jpg",
+      "date": "Sat, 19 Dec 2026 23:05:29 GMT",
+      "source": "BBC Technology",
+      "origin": "rss",
+      "sponsored": false,
+      "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "rss-bc50a72f23ca1c14",
+      "title": "I asked an AI bot to make my phone calls. Here's what happened",
+      "category": "Technology News",
+      "excerpt": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+      "body": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0a71/live/b9f56f30-faf4-11f1-80c4-a99833a66197.jpg",
+      "date": "Sun, 20 Dec 2026 00:40:33 GMT",
+      "source": "BBC Technology",
+      "origin": "rss",
+      "sponsored": false,
+      "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss"
+    },
+    {
       "id": "rss-995c0b925577e572",
       "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
       "category": "Technology News",
@@ -1651,34 +1679,6 @@
       "sponsored": false,
       "url": "https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027",
       "link": "https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027"
-    },
-    {
-      "id": "rss-3a10e1099c1ee754",
-      "title": "Tech Life",
-      "category": "Technology News",
-      "excerpt": "A music streaming platform is banning fully AI-generated content.",
-      "body": "A music streaming platform is banning fully AI-generated content.",
-      "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0ptfyc9.jpg",
-      "date": "Tue, 15 Dec 2026 21:00:00 GMT",
-      "source": "BBC Technology",
-      "origin": "rss",
-      "sponsored": false,
-      "url": "https://www.bbc.co.uk/sounds/play/w3ct8jz0?at_medium=RSS&at_campaign=rss",
-      "link": "https://www.bbc.co.uk/sounds/play/w3ct8jz0?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "rss-2f833277792ac8b7",
-      "title": "Tesla's self-driving system approved for whole of EU",
-      "category": "Technology News",
-      "excerpt": "Tesla says the approval is a \"positive step towards UK release\" of the technology, but campaigners have raised safety concerns.",
-      "body": "Tesla says the approval is a \"positive step towards UK release\" of the technology, but campaigners have raised safety concerns.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/252a/live/9dd78ac0-f88a-11f1-8c6e-a14b8e065084.jpg",
-      "date": "Tue, 15 Dec 2026 14:06:38 GMT",
-      "source": "BBC Technology",
-      "origin": "rss",
-      "sponsored": false,
-      "url": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
-      "link": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss"
     }
   ]
 }
