@@ -1,6 +1,48 @@
 {
   "articles": [
     {
+      "id": "rss-15b896cc3ae5bac4",
+      "title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
+      "category": "Technology News",
+      "excerpt": "If your heating bills are already climbing this winter, a smart thermostat is one way to potentially keep energy costs in check without sacrificing comfort. Aqara’s Thermostat Hub W200 is a particularly feature-packed option, and now through the end of today, December 24th, it’s matching its all-time low of $119.99 ($40 off) at Amazon. Aqara’s […]",
+      "body": "If your heating bills are already climbing this winter, a smart thermostat is one way to potentially keep energy costs in check without sacrificing comfort. Aqara’s Thermostat Hub W200 is a particularly feature-packed option, and now through the end of today, December 24th, it’s matching its all-time low of $119.99 ($40 off) at Amazon. Aqara’s […]",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Aqaras-Thermostat-Hub-W200-Deal-Image.png?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "date": "2026-12-24T10:30:00-05:00",
+      "source": "The Verge",
+      "origin": "rss",
+      "sponsored": false,
+      "url": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
+      "link": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale"
+    },
+    {
+      "id": "rss-3a72219d3dbc15ac",
+      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "category": "Technology News",
+      "excerpt": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the […]",
+      "body": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the […]",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25429570/Rabbit_R1_top.JPG?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "date": "2026-12-24T13:00:00-05:00",
+      "source": "The Verge",
+      "origin": "rss",
+      "sponsored": false,
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
+    },
+    {
+      "id": "rss-f4a451ae733af4bc",
+      "title": "Tech Life",
+      "category": "Technology News",
+      "excerpt": "AI is helping to provide essential government services to the people of Ukraine.",
+      "body": "AI is helping to provide essential government services to the people of Ukraine.",
+      "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0ps64ts.jpg",
+      "date": "Tue, 08 Dec 2026 21:00:00 GMT",
+      "source": "BBC Technology",
+      "origin": "rss",
+      "sponsored": false,
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct8jyz?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/sounds/play/w3ct8jyz?at_medium=RSS&at_campaign=rss"
+    },
+    {
       "id": "rss-cd77e614d6c11d7a",
       "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
       "category": "Technology News",
@@ -1637,48 +1679,6 @@
       "sponsored": false,
       "url": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
       "link": "https://www.nasa.gov/aeronautics/quantum-communications-first/"
-    },
-    {
-      "id": "rss-6f4687eb996688ed",
-      "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
-      "category": "Technology News",
-      "excerpt": "An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration. Known as the Liquid Oxygen Flight Demonstration (LOXSAT), the payload will test multiple cryogenic, or super-cold, fluid management technologies in low Earth orbit over nine months. Developed by Eta Space in collaboration with NASA, […]",
-      "body": "An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration. Known as the Liquid Oxygen Flight Demonstration (LOXSAT), the payload will test multiple cryogenic, or super-cold, fluid management technologies in low Earth orbit over nine months. Developed by Eta Space in collaboration with NASA, […]",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/f-c6767.jpg",
-      "date": "Fri, 18 Dec 2026 20:21:49 +0000",
-      "source": "NASA News",
-      "origin": "rss",
-      "sponsored": false,
-      "url": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
-      "link": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/"
-    },
-    {
-      "id": "rss-7d4d9ecdf3e68684",
-      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-      "category": "Technology News",
-      "excerpt": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the AI […]",
-      "body": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the AI […]",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-      "date": "2026-12-18T08:00:03-05:00",
-      "source": "The Verge",
-      "origin": "rss",
-      "sponsored": false,
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses"
-    },
-    {
-      "id": "rss-68a4127689e19081",
-      "title": "Silksong’s first expansion feels like a grand pirate adventure",
-      "category": "Technology News",
-      "excerpt": "Hollow Knight: Silksong was already a vast game before its new, free Sea of Sorrow expansion was released last week. With Silksong, developer Team Cherry constructed an intricately crafted world using color, sound, platforming, and combat. Each area felt distinct from the rest, whether it was a town covered in bells or a gross green […]",
-      "body": "Hollow Knight: Silksong was already a vast game before its new, free Sea of Sorrow expansion was released last week. With Silksong, developer Team Cherry constructed an intricately crafted world using color, sound, platforming, and combat. Each area felt distinct from the rest, whether it was a town covered in bells or a gross green […]",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_505522.png?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
-      "date": "2026-12-18T09:00:00-05:00",
-      "source": "The Verge",
-      "origin": "rss",
-      "sponsored": false,
-      "url": "https://www.theverge.com/games/1058487/hollow-knight-silksong-sea-of-sorrow-review",
-      "link": "https://www.theverge.com/games/1058487/hollow-knight-silksong-sea-of-sorrow-review"
     }
   ]
 }
