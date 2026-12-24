@@ -1,6 +1,48 @@
 {
   "articles": [
     {
+      "id": "rss-0092c554ba20ae81",
+      "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
+      "category": "Technology News",
+      "excerpt": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of holiday activities, and what a year it has been for Curiosity and the science and engineering teams. […]",
+      "body": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of holiday activities, and what a year it has been for Curiosity and the science and engineering teams. […]",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05109_opgs_edr_ncam_NLB_851051066EDR_F1271740NCAM00269M_.JPG?w=1024&h=1024&fit=clip",
+      "date": "Wed, 23 Dec 2026 22:42:08 +0000",
+      "source": "NASA News",
+      "origin": "rss",
+      "sponsored": false,
+      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
+      "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/"
+    },
+    {
+      "id": "rss-44a238c09a9fcbda",
+      "title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
+      "category": "Technology News",
+      "excerpt": "APOD Science APOD APOD: 2026 December 24 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Optical + […]",
+      "body": "APOD Science APOD APOD: 2026 December 24 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Optical + […]",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_ngc2264.jpg?w=690&h=1024&fit=clip",
+      "date": "Thu, 24 Dec 2026 05:05:00 +0000",
+      "source": "NASA News",
+      "origin": "rss",
+      "sponsored": false,
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/"
+    },
+    {
+      "id": "rss-4808b42aaf2604f8",
+      "title": "Tech Life",
+      "category": "Technology News",
+      "excerpt": "How the Nvidia story could impact women in tech. Plus Reddit’s COO on AI and anonymity.",
+      "body": "How the Nvidia story could impact women in tech. Plus Reddit’s COO on AI and anonymity.",
+      "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pqvc9f.jpg",
+      "date": "Tue, 01 Dec 2026 20:30:00 GMT",
+      "source": "BBC Technology",
+      "origin": "rss",
+      "sponsored": false,
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct8jyy?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/sounds/play/w3ct8jyy?at_medium=RSS&at_campaign=rss"
+    },
+    {
       "id": "rss-75bba19e0a126e8e",
       "title": "Christmas in Low Earth Orbit",
       "category": "Technology News",
@@ -1637,48 +1679,6 @@
       "sponsored": false,
       "url": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
       "link": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "rss-bf987f93274d77a7",
-      "title": "A Gold View of the Blue Planet",
-      "category": "Technology News",
-      "excerpt": "After slingshotting around Earth, an ESCAPADE spacecraft snapped farewell photos as it headed off toward the Red Planet.",
-      "body": "After slingshotting around Earth, an ESCAPADE spacecraft snapped farewell photos as it headed off toward the Red Planet.",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/a-gold-view-of-the-blue-planet/escapade_earth_ir_20261109_th.jpg?w=720&h=480&fit=clip",
-      "date": "Fri, 18 Dec 2026 05:01:00 +0000",
-      "source": "NASA News",
-      "origin": "rss",
-      "sponsored": false,
-      "url": "https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet/",
-      "link": "https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet/"
-    },
-    {
-      "id": "rss-0ddeeddd910a9ef9",
-      "title": "APOD: 2026 December 18 – Candidate GRB Lens Pair",
-      "category": "Technology News",
-      "excerpt": "APOD Science APOD APOD: 2026 December 18 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Candidate GRB Lens […]",
-      "body": "APOD Science APOD APOD: 2026 December 18 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Candidate GRB Lens […]",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/GrbLensB_FermiSwift_3200.jpg?w=1024&h=576&fit=clip",
-      "date": "Fri, 18 Dec 2026 05:05:00 +0000",
-      "source": "NASA News",
-      "origin": "rss",
-      "sponsored": false,
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/"
-    },
-    {
-      "id": "rss-4375aa1ea31a39ed",
-      "title": "Perseverance Update: The Martian Graffiti Artist",
-      "category": "Technology News",
-      "excerpt": "Written by Alex Jones, Ph.D. student at Imperial College London Dec. 18, 2026 Ever since landing in 2021, Perseverance has used its trusty abrasion tool to expose fresh rock surfaces for scientists to analyze, and its drill bit to collect rock core samples for potential future return to Earth. The rocks of the crater interior […]",
-      "body": "Written by Alex Jones, Ph.D. student at Imperial College London Dec. 18, 2026 Ever since landing in 2021, Perseverance has used its trusty abrasion tool to expose fresh rock surfaces for scientists to analyze, and its drill bit to collect rock core samples for potential future return to Earth. The rocks of the crater interior […]",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26752/PIA26752.jpg?w=1024&h=869&fit=clip",
-      "date": "Fri, 18 Dec 2026 06:12:30 +0000",
-      "source": "NASA News",
-      "origin": "rss",
-      "sponsored": false,
-      "url": "https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist/",
-      "link": "https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist/"
     }
   ]
 }
