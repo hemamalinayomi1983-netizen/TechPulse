@@ -1,6 +1,20 @@
 {
   "articles": [
     {
+      "id": "rss-8d0a388468812d0c",
+      "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
+      "category": "Technology News",
+      "excerpt": "APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Star Forming Region […]",
+      "body": "APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Star Forming Region […]",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_sh2106.jpg?w=864&h=627&fit=clip",
+      "date": "Fri, 25 Dec 2026 05:05:00 +0000",
+      "source": "NASA News",
+      "origin": "rss",
+      "sponsored": false,
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/"
+    },
+    {
       "id": "rss-15b896cc3ae5bac4",
       "title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
       "category": "Technology News",
@@ -1665,20 +1679,6 @@
       "sponsored": false,
       "url": "https://www.nasa.gov/image-article/space-station-festivities/",
       "link": "https://www.nasa.gov/image-article/space-station-festivities/"
-    },
-    {
-      "id": "rss-52ebae2a3a561380",
-      "title": "NASA Takes Quantum Communications to Skies",
-      "category": "Technology News",
-      "excerpt": "In a first for U.S. researchers, NASA experts sent individual particles of light between an aircraft and a ground station, advancing research aimed to help create a future of secure, quantum communications. This research, recently conducted at NASA’s Glenn Research Center in Cleveland, marks an initial step toward incorporating existing airborne systems into nationwide quantum […]",
-      "body": "In a first for U.S. researchers, NASA experts sent individual particles of light between an aircraft and a ground station, advancing research aimed to help create a future of secure, quantum communications. This research, recently conducted at NASA’s Glenn Research Center in Cleveland, marks an initial step toward incorporating existing airborne systems into nationwide quantum […]",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/grc-2026-c-06766.jpg",
-      "date": "Fri, 18 Dec 2026 19:22:10 +0000",
-      "source": "NASA News",
-      "origin": "rss",
-      "sponsored": false,
-      "url": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
-      "link": "https://www.nasa.gov/aeronautics/quantum-communications-first/"
     }
   ]
 }
