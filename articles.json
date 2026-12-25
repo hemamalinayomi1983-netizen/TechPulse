@@ -1,6 +1,62 @@
 {
   "articles": [
     {
+      "id": "rss-e52401df81743746",
+      "title": "Volkswagen is the canary in China’s automotive coal mine",
+      "category": "Technology News",
+      "excerpt": "Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't fix. Some have even questioned whether it will live to see its 90th anniversary next year. Given this is a corporation that breezed through Dieselgate and […]",
+      "body": "Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't fix. Some have even questioned whether it will live to see its 90th anniversary next year. Given this is a corporation that breezed through Dieselgate and […]",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2306572063.jpg?quality=90&strip=all&crop=0%2C10.737892056687%2C100%2C78.524215886627&w=1200",
+      "date": "2026-12-25T07:00:00-05:00",
+      "source": "The Verge",
+      "origin": "rss",
+      "sponsored": false,
+      "url": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
+      "link": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning"
+    },
+    {
+      "id": "rss-ffe6db58d84e6bd3",
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "category": "Technology News",
+      "excerpt": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]",
+      "body": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/JENSEN.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "date": "2026-12-25T07:00:00-05:00",
+      "source": "The Verge",
+      "origin": "rss",
+      "sponsored": false,
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth"
+    },
+    {
+      "id": "rss-2cd0c62e6691e64f",
+      "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
+      "category": "Technology News",
+      "excerpt": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been working on a \"dialed\" Negroni recipe. For the uninitiated, a Negroni is a famously simple cocktail. […]",
+      "body": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been working on a \"dialed\" Negroni recipe. For the uninitiated, a Negroni is a famously simple cocktail. […]",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04494_processed.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200",
+      "date": "2026-12-25T08:00:00-05:00",
+      "source": "The Verge",
+      "origin": "rss",
+      "sponsored": false,
+      "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
+      "link": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni"
+    },
+    {
+      "id": "rss-6e48c1f1e40fa634",
+      "title": "China threatens reprisals as Trump says he'll sign chip controls law",
+      "category": "Technology News",
+      "excerpt": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+      "body": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f4a8/live/74032840-0059-11f2-a018-bd4753dcd909.jpg",
+      "date": "Fri, 25 Dec 2026 12:50:42 GMT",
+      "source": "BBC Technology",
+      "origin": "rss",
+      "sponsored": false,
+      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+    },
+    {
       "id": "rss-8d0a388468812d0c",
       "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
       "category": "Technology News",
@@ -1623,62 +1679,6 @@
       "sponsored": false,
       "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/",
       "link": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/"
-    },
-    {
-      "id": "rss-657c5aabdd0e1f06",
-      "title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
-      "category": "Technology News",
-      "excerpt": "NASA’s Innovative Advanced Concepts program (NIAC) has selected 11 awardees for continued support of research projects with the potential to lead to breakthroughs ranging from radiation-protection therapy for astronauts on deep space missions to hopping robots that could explore one of Saturn’s moons. The multi-phase program funds early-stage ideas that could transform future NASA missions […]",
-      "body": "NASA’s Innovative Advanced Concepts program (NIAC) has selected 11 awardees for continued support of research projects with the potential to lead to breakthroughs ranging from radiation-protection therapy for astronauts on deep space missions to hopping robots that could explore one of Saturn’s moons. The multi-phase program funds early-stage ideas that could transform future NASA missions […]",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/2026-niac-ph-ii-web-graphic-banner-montage-final.png",
-      "date": "Fri, 18 Dec 2026 15:42:24 +0000",
-      "source": "NASA News",
-      "origin": "rss",
-      "sponsored": false,
-      "url": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/",
-      "link": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/"
-    },
-    {
-      "id": "rss-605d7ccd3ae8cc67",
-      "title": "EIC: Earth Science Technology Office",
-      "category": "Technology News",
-      "excerpt": "The Earth Science Technology Office (ESTO) is a NASA program within the Earth Science Division (ESD) investing in technologies to advance our understanding of Earth’s natural systems. Through an open, competitive solicitation process, ESTO provides grants to universities, corporations, and other institutions to explore new instrument designs and information systems. One such example is the […]",
-      "body": "The Earth Science Technology Office (ESTO) is a NASA program within the Earth Science Division (ESD) investing in technologies to advance our understanding of Earth’s natural systems. Through an open, competitive solicitation process, ESTO provides grants to universities, corporations, and other institutions to explore new instrument designs and information systems. One such example is the […]",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/eic/eic-videos/eic--esto/ESTO_Still2.png?w=1024&h=288&fit=clip",
-      "date": "Fri, 18 Dec 2026 16:00:00 +0000",
-      "source": "NASA News",
-      "origin": "rss",
-      "sponsored": false,
-      "url": "https://science.nasa.gov/svs/eic-earth-science-technology-office/",
-      "link": "https://science.nasa.gov/svs/eic-earth-science-technology-office/"
-    },
-    {
-      "id": "rss-f0fc7e3dd2a16d82",
-      "title": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
-      "category": "Technology News",
-      "excerpt": "Science instruments for NASA’s Dragonfly continue to arrive at the Johns Hopkins Applied Physics Laboratory (APL), where the rotorcraft is being assembled for its trip to Saturn’s haze-covered moon, Titan. The latest instrument, the Dragonfly Gamma-ray and Neutron Spectrometer (DraGNS), was integrated with the spacecraft in late November. Dragonfly is scheduled to launch in July […]",
-      "body": "Science instruments for NASA’s Dragonfly continue to arrive at the Johns Hopkins Applied Physics Laboratory (APL), where the rotorcraft is being assembled for its trip to Saturn’s haze-covered moon, Titan. The latest instrument, the Dragonfly Gamma-ray and Neutron Spectrometer (DraGNS), was integrated with the spacecraft in late November. Dragonfly is scheduled to launch in July […]",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/dragonfly/DraGNS_Install.jpg?w=1024&h=682&fit=clip",
-      "date": "Fri, 18 Dec 2026 16:56:28 +0000",
-      "source": "NASA News",
-      "origin": "rss",
-      "sponsored": false,
-      "url": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
-      "link": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/"
-    },
-    {
-      "id": "rss-280f9e69dd10cc38",
-      "title": "Space Station Festivities",
-      "category": "Technology News",
-      "excerpt": "NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a festive holiday portrait aboard the International Space Station’s Unity module on Dec. 14, 2026. Image credit: NASA",
-      "body": "NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a festive holiday portrait aboard the International Space Station’s Unity module on Dec. 14, 2026. Image credit: NASA",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0311075orig.jpg",
-      "date": "Fri, 18 Dec 2026 17:10:13 +0000",
-      "source": "NASA News",
-      "origin": "rss",
-      "sponsored": false,
-      "url": "https://www.nasa.gov/image-article/space-station-festivities/",
-      "link": "https://www.nasa.gov/image-article/space-station-festivities/"
     }
   ]
 }
