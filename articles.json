@@ -1,6 +1,20 @@
 {
   "articles": [
     {
+      "id": "rss-e04410d5b0f6b77e",
+      "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
+      "category": "Technology News",
+      "excerpt": "APOD Science APOD APOD: 2026 December 27:… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated Geminid Meteors over […]",
+      "body": "APOD Science APOD APOD: 2026 December 27:… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated Geminid Meteors over […]",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Geminids26_Luo_2880.jpg?w=768&h=1024&fit=clip",
+      "date": "Sun, 27 Dec 2026 05:05:00 +0000",
+      "source": "NASA News",
+      "origin": "rss",
+      "sponsored": false,
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/"
+    },
+    {
       "id": "rss-0d6532f1a7a839a6",
       "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
       "category": "Technology News",
@@ -1665,20 +1679,6 @@
       "sponsored": false,
       "url": "https://www.bbc.co.uk/iplayer/episode/m00362r5?at_medium=RSS&at_campaign=rss",
       "link": "https://www.bbc.co.uk/iplayer/episode/m00362r5?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "rss-3d8f05f75b9061b9",
-      "title": "Tech Life",
-      "category": "Technology News",
-      "excerpt": "Experts from around the world plot the progress of AI development every five years.",
-      "body": "Experts from around the world plot the progress of AI development every five years.",
-      "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0ppq4sx.jpg",
-      "date": "Tue, 24 Nov 2026 21:00:00 GMT",
-      "source": "BBC Technology",
-      "origin": "rss",
-      "sponsored": false,
-      "url": "https://www.bbc.co.uk/sounds/play/w3ct8jyx?at_medium=RSS&at_campaign=rss",
-      "link": "https://www.bbc.co.uk/sounds/play/w3ct8jyx?at_medium=RSS&at_campaign=rss"
     }
   ]
 }
